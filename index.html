@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HIỆN TƯỢNG CẢM ỨNG ĐIỆN TỪ</title>
+<meta name="claude:search" content="Phòng thí nghiệm Vật lí 2D và 3D tương tác bằng tiếng Việt: từ thông, hiện tượng cảm ứng điện từ và ứng dụng, có phần lí thuyết và phần thí nghiệm. Người học kéo nam châm, cuộn dây, thanh dẫn, nối dây, xem điện kế và đồ thị; có máy phát điện xoay chiều và máy biến áp, chế độ sáng và tối. Electromagnetic induction (Faraday, Lenz) virtual lab.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.178.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.178.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="app">
+<header>
+  <div class="hl"><button id="menuB" class="rb" aria-expanded="false" aria-controls="menu" aria-label="Chọn chương" title="Chọn chương"><svg class="i" viewBox="0 0 24 24"><path class="s" d="M3 12.2 12 4.500l9 7.700"/><path d="M12 8 5.500 13.500V19a1 1 0 0 0 1 1H10v-4.700h4V20h3.500a1 1 0 0 0 1-1v-5.500z"/></svg></button><div class="sch">TRƯỜNG THPT TRẦN QUỐC TOẢN - ĐỒNG THÁP<br>NHÓM GV VẬT LÍ</div></div>
+  <h1>HIỆN TƯỢNG CẢM ỨNG ĐIỆN TỪ</h1>
+  <div class="tools" id="tools"></div>
+  <div id="menu" class="pop" hidden></div>
+  <div id="set" class="pop" hidden></div>
+</header>
+<main id="main">
+  <div class="side" id="L">
+    <div id="part" class="two" role="group" aria-label="Phần"></div>
+    <div id="toc" hidden></div>
+    <div id="exp"></div>
+    <section id="kitS"><p class="kn">Kéo thiết bị ra bàn. Kéo trả lại đây để cất.</p><div class="kit" id="kit"></div></section>
+    <section id="ctlS"><div id="ctl"></div></section>
+  </div>
+  <div id="C">
+    <div id="stage"><canvas id="cv" aria-label="Mô hình tương tác"></canvas><canvas id="ov"></canvas>
+      <div id="formula" class="info"></div><div id="stats"></div>
+      <div id="bar"><div id="act"></div><div id="hint"></div></div>
+      <div id="toast" role="status"></div></div>
+    <article id="theory" hidden></article>
+    <button class="hd" id="hL"></button><button class="hd" id="hR"></button>
+  </div>
+  <div class="side" id="R"></div>
+</main>
+</div>
+<img id="ghost" alt=""><dialog id="help"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
