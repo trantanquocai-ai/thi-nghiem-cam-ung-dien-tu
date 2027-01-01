@@ -1,0 +1,10 @@
+{
+  "name": "Hiện tượng cảm ứng điện từ",
+  "short_name": "Cảm ứng điện từ",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#0f1626"
+}
